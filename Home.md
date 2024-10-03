@@ -1,4 +1,4 @@
-Welcome to the PyTibia wiki!
-
-[[Título da Página]]
-[Texto do Link](lele)
+- maneira eficiente de lidar com pixel
+- falar sobre a escala BGRA
+- como criar funcionalidades de parse
+- como corrigir bugs de parse
