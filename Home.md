@@ -3,6 +3,11 @@
 * Como organizar módulos
 * Como organizar funcionalidades de cada módulo
 
+## Condutas de desenvolvimento
+
+*
+*
+
 ## Parse
 
 * maneira eficiente de lidar com imagem e pixels
