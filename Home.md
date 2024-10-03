@@ -1,6 +1,6 @@
 ## Regras
 
-* Como organizar módulos
+* Como organizar modularizar funcionalidades
 * Como organizar funcionalidades de cada módulo
 * Como organizar business rules e application rules
 
