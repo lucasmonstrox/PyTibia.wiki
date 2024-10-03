@@ -11,7 +11,6 @@
 * restrições do cliente
 * gráficos do cliente
 
-
 ## Condutas de desenvolvimento
 
 * code review feito pelo lelec0
