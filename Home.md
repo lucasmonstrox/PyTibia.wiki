@@ -20,6 +20,7 @@
 ## Funcionalidades
 
 * como desenvolver
+* como debugar
 * como validar manual em multi plataforma
 * como testar funcionalidades
 * como corrigir bugs
