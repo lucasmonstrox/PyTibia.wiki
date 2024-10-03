@@ -24,4 +24,4 @@
 
 ## Cliente
 
-como configurar o cliente
+* como configurar e padronizar o cliente
