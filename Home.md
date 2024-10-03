@@ -23,6 +23,8 @@
 * maneira eficiente de lidar com imagem e pixels
 * falar sobre a escala BGRA que vai ser utilizada
 * como desenvolver
+* criação de benchmarks
+* criação de samples
 * como testar testar
 * como corrigir bugs
 
