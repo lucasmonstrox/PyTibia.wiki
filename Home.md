@@ -13,15 +13,16 @@
 
 * maneira eficiente de lidar com imagem e pixels
 * falar sobre a escala BGRA que vai ser utilizada
-* como criar funcionalidades de parse
-* como testar parse
-* como corrigir bugs de parse
+* como desenvolver
+* como testar testar
+* como corrigir bugs
 
 ## Funcionalidades
 
-* como desenvolver funcionalidades
-* como validar em multi plataforma
-* como corrigir bugs de funcionalidades
+* como desenvolver
+* como validar manual em multi plataforma
+* como testar funcionalidades
+* como corrigir bugs
 
 ## Cliente
 
