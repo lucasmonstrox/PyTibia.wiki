@@ -1,3 +1,8 @@
+## Regras
+
+* Como organizar módulos
+* Como organizar funcionalidades de cada módulo
+
 ## Parse
 
 * maneira eficiente de lidar com imagem e pixels
