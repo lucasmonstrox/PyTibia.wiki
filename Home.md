@@ -4,9 +4,15 @@
 * Como organizar funcionalidades de cada módulo
 * Como organizar business rules e application rules
 
+## Cliente
+
+* como configurar e padronizar o cliente
+* restrições do cliente
+* gráficos do cliente
+
 ## Condutas de desenvolvimento
 
-*
+* code review feito pelo lelec0
 *
 
 ## Parse
@@ -24,9 +30,3 @@
 * como validar manual em multi plataforma
 * como testar funcionalidades
 * como corrigir bugs
-
-## Cliente
-
-* como configurar e padronizar o cliente
-* restrições do cliente
-* gráficos do cliente
