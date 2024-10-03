@@ -28,3 +28,5 @@
 ## Cliente
 
 * como configurar e padronizar o cliente
+* restrições do cliente
+* gráficos do cliente
