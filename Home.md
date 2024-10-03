@@ -14,6 +14,8 @@
 
 * code review feito pelo lelec0
 * gerar docBlocks
+* padroes de commit
+* utilização de SEMVER para entrega
 
 ## Parse
 
