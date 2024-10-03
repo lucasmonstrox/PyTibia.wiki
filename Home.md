@@ -7,5 +7,9 @@
 
 ## Funcionalidades
 
-* ae
-* ae
+* como testar funcionalidades
+* como corrigir bugs de funcionalidades
+
+## Cliente
+
+como configurar o cliente
