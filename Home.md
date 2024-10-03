@@ -17,7 +17,8 @@
 
 ## Funcionalidades
 
-* como testar funcionalidades
+* como desenvolver funcionalidades
+* como validar em multi plataforma
 * como corrigir bugs de funcionalidades
 
 ## Cliente
