@@ -13,7 +13,7 @@
 ## Condutas de desenvolvimento
 
 * code review feito pelo lelec0
-*
+* gerar docBlocks
 
 ## Parse
 
