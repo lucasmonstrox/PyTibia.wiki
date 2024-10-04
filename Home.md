@@ -25,6 +25,7 @@
 * maneira eficiente de lidar com imagem e pixels
 * falar sobre a escala BGRA que vai ser utilizada
 * falar sobre algumas coisas em gray
+* template matching, pixel signature ou hashtable
 * como desenvolver
 * criação de benchmarks
 * criação de samples
