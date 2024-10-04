@@ -18,6 +18,7 @@
 * padroes de commit
 * utilização de SEMVER para entrega
 * report de bug em issues(criar template)
+* template de pull request
 
 ## Parse
 
