@@ -14,7 +14,7 @@
 ## Condutas de desenvolvimento
 
 * code review feito pelo lelec0
-* gerar docBlocks
+* gerar docBlocks(depois)
 * padroes de commit
 * utilização de SEMVER para entrega
 * report de bug em issues
