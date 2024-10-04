@@ -32,6 +32,7 @@
 
 ## Funcionalidades
 
+* validar correlação com outras funcionalidades
 * como desenvolver
 * como debugar
 * como validar manual em multi plataforma
