@@ -27,7 +27,7 @@
 * como desenvolver
 * criação de benchmarks
 * criação de samples
-* como testar testar
+* como testar
 * como corrigir bugs
 
 ## Funcionalidades
