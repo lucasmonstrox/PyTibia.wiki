@@ -17,7 +17,7 @@
 * gerar docBlocks(depois)
 * padroes de commit
 * utilização de SEMVER para entrega
-* report de bug em issues
+* report de bug em issues(criar template)
 
 ## Parse
 
