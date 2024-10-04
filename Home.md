@@ -39,3 +39,5 @@
 * como validar manual em multi plataforma
 * como testar funcionalidades
 * como corrigir bugs
+
+## Releases
