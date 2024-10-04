@@ -32,7 +32,7 @@
 
 ## Funcionalidades
 
-* dependências de módulos
+* dependências de módulos e concorrência com modulos superiores
 * correlação com outras funcionalidades
 * como desenvolver
 * como debugar
