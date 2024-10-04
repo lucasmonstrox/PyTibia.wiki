@@ -24,6 +24,7 @@
 
 * maneira eficiente de lidar com imagem e pixels
 * falar sobre a escala BGRA que vai ser utilizada
+* falar sobre algumas coisas em gray
 * como desenvolver
 * criação de benchmarks
 * criação de samples
